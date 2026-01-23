@@ -1,4 +1,4 @@
-////Role: Customer, Librarian, Admin
+////Role: Reader, Librarian, Admin
 ////Mô tả: Trang web sẽ bao gồm các phần chính sau:
 ////1.Trang chủ: Hiển thị các sách mới, sách nổi bật và các danh mục sách.
 ////2.Trang sách: Hiển thị chi tiết sách, bao gồm hình ảnh, mô tả, tác giả, số lượng còn lại và đánh giá từ người dùng.
@@ -8,7 +8,7 @@
 ////6.Quản lý mượn/trả sách: Theo dõi và cập nhật trạng thái mượn/trả sách.
 ////7.Quản lý người dùng: Quản lý thông tin và lịch sử mượn sách của người dùng.
 //// Role và Chức năng
-////1.Customer (khách hang):
+////1.Reader (khách hang):
 ////- Đăng ký tài khoản/Đăng nhập(Log in): Người dùng mới tạo tài khoản bằng cách nhập thông tin như tên, email, mật khẩu sau đó đăng nhập bằng tài khoản đã tạo.
 ////- Xem danh sách sách: Xem danh mục các sách có sẵn, tìm kiếm sách theo từ khóa hoặc bộ lọc (tác giả, thể loại,…).
 ////- Xem chi tiết sách: Xem thông tin chi tiết của sách: tên sách, tác giả, mã sách, nsx, số lượng sách, giá sách, trạng thái sách: trc va sau khi cho mượn.
@@ -36,32 +36,17 @@
 ////- Quản lý mượn/trả sách: Xem danh sách mượn/trả sách.
 ////- Thống kê và báo cáo: Thống kê số lượng sách mượn/trả, báo cáo người dùng.
 ////- Đăng xuất: Kết thúc phiên làm việc và đăng xuất khỏi hệ thống
-//package lesson_cuoikhoa.libraries;
-//import lesson_cuoikhoa.libraries.view.Menu;
-//import java.util.Scanner;
-//
-//public class Main {
-//    public static void main(String[] args) {
-//        Menu menu = new Menu();
-//        menu.displayMainMenu(); // Start the application
-//    }
-//}
 package com.demo.do_an;
-import com.demo.do_an.libraries.view.Menu;
+
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
+
 public class DoAnApplication {
 
-	public static void main(String[] args) {
-		   Menu menu = new Menu();
-           menu.displayMainMenu(); // Start the application
-		SpringApplication.run(DoAnApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(DoAnApplication.class, args);
+    }
 
 }
-
-
-
-
